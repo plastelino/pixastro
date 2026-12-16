@@ -31,7 +31,7 @@ Cada archivo es la aplicación completa: no hace falta instalar nada más.
 
 PixAstro es gratuito. Si te resulta útil y quieres ayudar a que siga mejorando:
 
-[![Donar con PayPal](https://img.shields.io/badge/Donar-PayPal-00457C?logo=paypal&logoColor=white)](https://www.paypal.com/biz/profile/babaloo)
+<p><a href="https://www.paypal.com/biz/profile/babaloo"><img src="https://img.shields.io/badge/Donar%20con%20PayPal-0070BA?style=for-the-badge&logo=paypal&logoColor=white" height="48" alt="Donar con PayPal"></a></p>
 
 ## Cómo se usa
 
@@ -76,7 +76,7 @@ Each file is the complete application: nothing else to install.
 
 PixAstro is free. If you find it useful and want to help it keep improving:
 
-[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?logo=paypal&logoColor=white)](https://www.paypal.com/biz/profile/babaloo)
+<p><a href="https://www.paypal.com/biz/profile/babaloo"><img src="https://img.shields.io/badge/Donate%20with%20PayPal-0070BA?style=for-the-badge&logo=paypal&logoColor=white" height="48" alt="Donate with PayPal"></a></p>
 
 ### How it works
 
