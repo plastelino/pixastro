@@ -99,7 +99,7 @@ Procesado de astrofotografía para principiantes. Arrastras la carpeta con tu se
   <tr>
     <td width="33%" align="center">
       <img src="https://www.pixastro.org/img/jupiter.jpg" alt="Júpiter planetaria"><br>
-      <sub><b>Júpiter · Planetaria</b><br>AP multipunto + Deconv. + Wavelets (Eise.app SER)</sub>
+      <sub><b>Júpiter · Planetaria</b><br>Apilado y procesado en PixAstro · vídeo SER bruto de muestra de Eise.app</sub>
     </td>
     <td width="33%" align="center">
       <img src="https://www.pixastro.org/img/sol.jpg" alt="Sol en H-alfa"><br>
@@ -179,7 +179,7 @@ Astrophotography processing for beginners. Drop in your deep-sky session folder 
   <tr>
     <td width="33%" align="center">
       <img src="https://www.pixastro.org/img/jupiter.jpg" alt="Jupiter planetary"><br>
-      <sub><b>Jupiter · Planetary</b><br>Multipoint AP + Deconv. + Wavelets (Eise.app SER)</sub>
+      <sub><b>Jupiter · Planetary</b><br>Stacked &amp; processed in PixAstro · raw sample SER video from Eise.app</sub>
     </td>
     <td width="33%" align="center">
       <img src="https://www.pixastro.org/img/sol.jpg" alt="Sun in H-alpha"><br>
